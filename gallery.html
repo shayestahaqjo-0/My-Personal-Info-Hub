@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Gallery</title>
+<style>
+body { 
+    font-family: Arial, sans-serif; 
+    background:#f8fafc; 
+    margin:0; 
+}
+header, footer { 
+    background:#2563eb; 
+    color:white; 
+    padding:1rem; 
+    text-align:center; }
+nav a { 
+    color:white;
+     margin:0 15px; 
+     text-decoration:none; 
+     font-weight:bold; }
+main { 
+    padding:2rem; 
+}
+.grid { 
+    display:grid; 
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); 
+    gap:1rem; 
+}
+figure { 
+    background:white; 
+    padding:10px 10px 10px 10px; 
+    border-radius:10px;
+ }
+img { 
+    width:250px;
+    height: 200px; 
+    border-radius:10px; 
+}
+p{
+    text-align:center;
+    margin-top:2rem;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>My Gallery</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="about_me.html">About Me</a>
+<a href="contact.html">Contact</a>
+<a href="gallery.html">Gallery</a>
+</nav>
+</header>
+
+<main>
+<div class="grid">
+<figure>
+<img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?w=800" title="img">
+<figcaption>Hope for a better future</figcaption>
+</figure>
+
+<figure>
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800" title="img">
+<figcaption>Learning and growth</figcaption>
+</figure>
+
+<figure>
+<img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=800" title="img">
+<figcaption>Love for books</figcaption>
+</figure>
+
+<figure>
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800" title="img">
+<figcaption>Dreams and goals</figcaption>
+</figure>
+</div>
+
+<p>
+<a href="index.html">← Back to Home</a>
+</p>
+</main>
+
+<footer>
+<p>© 2026 Shayesta Haqjo</p>
+</footer>
+
+</body>
+</html>
